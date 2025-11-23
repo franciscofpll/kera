@@ -1,0 +1,3 @@
+task :tu-tu-print do
+  p "TU-TU-RU"
+end
